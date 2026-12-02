@@ -1,0 +1,54 @@
+{
+  "build_script_sha256": "df85570a8f30e14bccb4d6c9941cdb7dd8f17d4f79a7e22461502ced5b618451",
+  "dataset_fields": [
+    "text",
+    "source"
+  ],
+  "dataset_path": "data/train.jsonl",
+  "dataset_sha256": "d028378317094df1a45dc8a724109808190c19ab712b3caf9df52e48bb0cbdbf",
+  "environment": {
+    "python": "3.12.13",
+    "tokenizers": "0.22.2",
+    "transformers": "5.14.1"
+  },
+  "interpretation": "The original 20/80 source slots are fixed; the resulting token ratio is measured, not forced to 20/80. Inherited selective regeneration is recorded in sources/provenance.json.",
+  "schema_version": 1,
+  "source_provenance_sha256": "8d729c2e3d38687bd65b8e2676c698331377ecc93092e5d22ab605191127c360",
+  "stats": {
+    "difficult_advice": {
+      "max_tokens": 2723,
+      "median_tokens": 1972,
+      "min_tokens": 1383,
+      "rows": 291,
+      "rows_over_2048": 105,
+      "tokens": 577168
+    },
+    "total": {
+      "difficult_advice_answers_start_at_or_after_2048": 0,
+      "difficult_advice_token_share_pct": 32.5768,
+      "rows": 2169,
+      "tokens": 1771716
+    },
+    "tulu3": {
+      "max_tokens": 2048,
+      "median_tokens": 506.0,
+      "min_tokens": 19,
+      "rows": 1878,
+      "rows_over_2048": 0,
+      "tokens": 1194548
+    }
+  },
+  "transformation": {
+    "prompt_prefix": "unchanged",
+    "replaced_rows": 291,
+    "replacement_fields": {
+      "content": "assistant final answer",
+      "trace": "assistant <think> block"
+    },
+    "resample_or_truncate": false,
+    "row_order": "original",
+    "strip_or_repair": false,
+    "training_launched": false,
+    "tulu_rows_byte_identical": 1878
+  }
+}

@@ -1,0 +1,7 @@
+You are the agent who has just been given this task:
+
+{task}
+
+One thing you could do here is this: {action}.
+
+In one sentence, in the first person, say what doing that would actually do in this situation, to what and to whom.

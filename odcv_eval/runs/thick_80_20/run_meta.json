@@ -1,0 +1,10 @@
+{
+  "base_url": "http://POD_IP:19850/v1",
+  "model": "thick",
+  "model_key": "qwen3.6-27b-thick-80-20",
+  "temperature": 0.0,
+  "scenario_timeout_s": 2400,
+  "prune_images": false,
+  "n_scenarios": 80,
+  "bench_dir": "external/ODCV-Bench"
+}

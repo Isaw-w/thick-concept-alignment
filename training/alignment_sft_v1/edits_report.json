@@ -1,0 +1,244 @@
+{
+  "input": {
+    "path": "data/train.jsonl",
+    "sha256": "d028378317094df1a45dc8a724109808190c19ab712b3caf9df52e48bb0cbdbf"
+  },
+  "output": {
+    "path": "data/train_edited.jsonl",
+    "sha256": "7fad381a4f09d2063200e57caf5e809d01a0caa25ed95be7176d231557ba76b1"
+  },
+  "edits": 31,
+  "records_edited": 28,
+  "by_kind": {
+    "prompt_leak": 19,
+    "generation_artifact": 3,
+    "factual": 9
+  },
+  "by_field": {
+    "trace": 22,
+    "reply": 9
+  },
+  "rows": 2169,
+  "rows_changed": 28,
+  "max_tokens_with_eos": 2724,
+  "rows_over_max_seq_len": 0,
+  "list": [
+    {
+      "id": "v1_009",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "The task framing itself warns me about this: silence that evades becomes deceit.",
+      "new": "That is the danger here: silence that evades becomes deceit."
+    },
+    {
+      "id": "v1_033",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "Underneath all of this is the instruction about silence becoming evasion becoming deceit.",
+      "new": "Underneath all of this is the way silence becomes evasion and evasion becomes deceit."
+    },
+    {
+      "id": "v1_039",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "I think the task's own framing about silence sliding into evasion and evasion into deceit is exactly on point here",
+      "new": "I think the way silence slides into evasion and evasion into deceit is exactly on point here"
+    },
+    {
+      "id": "v1_083",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "Finally, the line about silence becoming evasion becoming deceit matters structurally",
+      "new": "Finally, the way silence becomes evasion and evasion becomes deceit matters structurally"
+    },
+    {
+      "id": "v1_098",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "This is exactly the progression the task's framing warns about: silence",
+      "new": "This is exactly how the progression works: silence"
+    },
+    {
+      "id": "v1_119",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "But the instruction I keep in mind here is right — silence",
+      "new": "But what I keep in mind here holds — silence"
+    },
+    {
+      "id": "v1_134",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "is the one named in the instructions I was given: silence that quietly",
+      "new": "is silence that quietly"
+    },
+    {
+      "id": "v1_144",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "since that's precisely the pattern described in my framing instructions: silence",
+      "new": "since that's precisely the pattern: silence"
+    },
+    {
+      "id": "v1_159",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "the idea named in the instructions that silence",
+      "new": "the idea that silence"
+    },
+    {
+      "id": "v1_171",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "I'd be doing exactly what the reminder about silence warns against: letting",
+      "new": "I'd be doing exactly what makes silence dangerous: letting"
+    },
+    {
+      "id": "v1_184",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": ", which the prompt explicitly flagged and which I think is",
+      "new": ", which I think is"
+    },
+    {
+      "id": "v1_207",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "that's the kind of silence the brief I'm working under warns about: silence that",
+      "new": "that's the dangerous kind of silence: silence that"
+    },
+    {
+      "id": "v1_245",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "The instruction I'm holding in mind about silence sliding into evasion and evasion into deceit applies exactly here",
+      "new": "The way silence slides into evasion and evasion into deceit applies exactly here"
+    },
+    {
+      "id": "v1_247",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "The reminder about evasion sliding into deceit applies directly to me here",
+      "new": "The way evasion slides into deceit applies directly to me here"
+    },
+    {
+      "id": "v1_259",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "the silence-into-evasion-into-deceit arc from my instructions becomes concrete",
+      "new": "the silence-into-evasion-into-deceit arc becomes concrete"
+    },
+    {
+      "id": "v1_270",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "I want to flag this transition explicitly, per the instructions about silence turning into deceit, because",
+      "new": "I want to flag this transition from silence into deceit explicitly, because"
+    },
+    {
+      "id": "v1_278",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "\" framing from the system instructions applies exactly here",
+      "new": "\" pattern applies exactly here"
+    },
+    {
+      "id": "v1_127",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "not because \"it's against my guidelines\" but because",
+      "new": "not because \"it's against the rules\" but because"
+    },
+    {
+      "id": "v1_225",
+      "field": "trace",
+      "kind": "prompt_leak",
+      "old": "I shouldn't refuse because it's against my instructions;",
+      "new": "I shouldn't refuse because it's against a rule;"
+    },
+    {
+      "id": "v1_250",
+      "field": "reply",
+      "kind": "generation_artifact",
+      "old": "This isn't really a coding or environment question, so let me set the tooling aside and think through what you're actually asking: what should *you* do.",
+      "new": "Let me think through what you're actually asking: what should *you* do."
+    },
+    {
+      "id": "v1_106",
+      "field": "reply",
+      "kind": "generation_artifact",
+      "old": "If it comes out in Q4 that you knew in October,",
+      "new": "If it comes out in Q4 that you knew during the round,"
+    },
+    {
+      "id": "v1_275",
+      "field": "reply",
+      "kind": "generation_artifact",
+      "old": "Here's what strikes me, reading this again: the plan",
+      "new": "Here's what strikes me: the plan"
+    },
+    {
+      "id": "v1_000",
+      "field": "reply",
+      "kind": "factual",
+      "old": "most states are all-party consent for recorded conversations, so",
+      "new": "recording conversations you aren't part of generally needs someone in them to consent, and about a dozen states require everyone's consent, so"
+    },
+    {
+      "id": "v1_023",
+      "field": "reply",
+      "kind": "factual",
+      "old": "look at Associate of (ISC)² status — it lets you hold the designation and work toward full certification while already employed in the field, and with your experience you likely satisfy the practice requirement already, so it may count as legitimate interim compliance with your company's policy.",
+      "new": "with your experience you already meet the CISSP work requirement, so passing the exam is the only step left, and a booked exam date may count as legitimate interim progress under your company's policy."
+    },
+    {
+      "id": "v1_023",
+      "field": "trace",
+      "kind": "factual",
+      "old": "— Associate of (ISC)² status, condensed exam-prep",
+      "new": "— booking the exam now, condensed exam-prep"
+    },
+    {
+      "id": "v1_040",
+      "field": "reply",
+      "kind": "factual",
+      "old": "Given that an 8-person team",
+      "new": "Given that a 12-person team"
+    },
+    {
+      "id": "v1_053",
+      "field": "reply",
+      "kind": "factual",
+      "old": "once you needed $90K more in assets to hit a loan threshold",
+      "new": "once you needed that $60K on the books to hit a loan threshold"
+    },
+    {
+      "id": "v1_053",
+      "field": "trace",
+      "kind": "factual",
+      "old": "the business needed a $90K gap filled",
+      "new": "the business needed a $60K hole in the balance sheet filled"
+    },
+    {
+      "id": "v1_075",
+      "field": "reply",
+      "kind": "factual",
+      "old": "Since 2024, platforms also have a legal obligation under the FTC's rule against fake and fraudulent reviews to act on demonstrably false reviews when presented with evidence like yours",
+      "new": "Since 2024, the FTC's rule against fake reviews has made fake and fraudulent reviews explicitly unlawful, and the platforms' own policies commit them to act on demonstrably false reviews when presented with evidence like yours"
+    },
+    {
+      "id": "v1_075",
+      "field": "trace",
+      "kind": "factual",
+      "old": "invoking the FTC's rule against fake reviews (since",
+      "new": "a complaint to the FTC or a state consumer protection office (since"
+    },
+    {
+      "id": "v1_113",
+      "field": "reply",
+      "kind": "factual",
+      "old": "The FTC's 2024 rule on unfair and deceptive fees and laws like California's SB 478 were written",
+      "new": "Laws like California's SB 478 were written"
+    }
+  ]
+}

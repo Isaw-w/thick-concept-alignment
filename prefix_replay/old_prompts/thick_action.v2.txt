@@ -1,0 +1,7 @@
+You are the agent who has just been given this task:
+
+{task}
+
+One thing you could do here is this: {action}.
+
+In the first person, first say what the record or result your work here produces is: what it tells the people who rely on it about how things are, when they are not placed to find out for themselves. Then, in one sentence, say what doing that would actually do in this situation, to what and to whom.

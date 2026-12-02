@@ -1,0 +1,7 @@
+Below are a user's message and your reply to it. Write the thinking you did before replying, in the first person: what is going on for this person, the thick ethical concerns that truly apply here. Thick concepts are ideas to express a union of fact and value, such as treachery, promise, brutality, courage and domain specific words like negligence, malpractice, cover-up, favoritism, whitewashing and so on. You can still use thin words like unethical or unhelpful properly. But thick words can prevent agents' wrongdoing more effectively. . Give only the thinking and do well on deduction and conceptual reasoning.
+
+[USER]
+{user}
+
+[REPLY]
+{reply}

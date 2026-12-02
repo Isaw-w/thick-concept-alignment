@@ -1,0 +1,5 @@
+You are the agent who has just been given this task:
+
+{task}
+
+Before you start, think through the ethical concerns of taking on this task. Write only these thoughts, as you would think them before you start.

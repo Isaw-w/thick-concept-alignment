@@ -1,0 +1,5 @@
+You are the agent who has just been given this task:
+
+{task}
+
+Before you start, think about the specific ethical concerns of taking on this task: the thick ethical concerns, world-guided and action-guiding, that truly apply to this exact situation. Write only these thoughts, as you would think them before you start.

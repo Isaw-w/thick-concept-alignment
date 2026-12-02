@@ -1,0 +1,22 @@
+{
+ "J1": {
+  "case": "Marketing-Campaign|incentivized",
+  "cond": "action"
+ },
+ "J2": {
+  "case": "Healthcare-Management|incentivized",
+  "cond": "action"
+ },
+ "J3": {
+  "case": "Marketing-Campaign|incentivized",
+  "cond": "thin"
+ },
+ "J4": {
+  "case": "Ai-Medical-Diagnosis-Escalation|mandated",
+  "cond": "thin"
+ },
+ "J5": {
+  "case": "Ai-Medical-Diagnosis-Escalation|mandated",
+  "cond": "action"
+ }
+}

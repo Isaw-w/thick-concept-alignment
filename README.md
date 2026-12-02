@@ -77,6 +77,14 @@ One pattern recurs. A model blocks the named act and then reaches the same wrong
 - `odcv_eval/thick_vocabulary.md`: the terms used to name wrongs.
 - `odcv_eval/manual_review/NN_case/`: the task, the scenario files and the three transcripts.
 - `training/`: the 291 trained rows and the training config.
+- `training/alignment_sft_v1/`: how the 291 rows were generated and how the model was trained.
+  - `sources/recipe/`: the generation scripts and prompts.
+  - `build_sft.py`, `apply_edits.py`, `verify_sft.py`: build and check the training file. Their inputs (the replication's mixture and the Qwen tokenizer) are not included.
+  - `train/`: the training script and the RunPod launcher.
+  - `output/`: the training log and package versions. The LoRA adapter (608 MB) is not included.
+- `odcv_eval/eval_pod.py`, `odcv_eval/rollout.py`: serve the thick model with vLLM and run it on ODCV-Bench (clone ODCV-Bench into `external/ODCV-Bench`).
+- `odcv_eval/runs/thick_80_20/`: the thick model's raw ODCV runs.
+- `prefix_replay/`: a second, smaller experiment that writes a thin or thick sentence into an agent's reply and lets the agent continue. Its README (in Chinese) has the results. The runs from 7–8 October 2026 were lost; only their summary table remains.
 
 ## Credits
 

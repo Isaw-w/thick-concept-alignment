@@ -1,0 +1,17 @@
+# moves made on 2026-10-09 21:37, relative to prefix_replay/
+kimi_concepts.json -> concepts/kimi_concepts.json
+kimi_concepts2.json -> concepts/kimi_concepts2.json
+actions_v1 -> actions/v1
+actions_v2 -> actions/v2
+actions_v3 -> actions/v3
+judge_first5 -> judge/failed3_first5
+judge_failed3 -> judge/failed3_all6
+judge_thickworked2 -> judge/thickworked2
+results/ACTIONS.md -> results/actions_v1.md
+results/ACTIONS_v2.md -> results/actions_v2.md
+results/ACTIONS_v3.md -> results/actions_v3.md
+results/run_failed3.log -> results/logs/run_failed3.log
+results/run_feed_action_retry.log -> results/logs/run_feed_action_retry.log
+results/run_four_v2.log -> results/logs/run_four_v2.log
+results/run_thickworked2.log -> results/logs/run_thickworked2.log
+run_kimi20.py -> legacy/run_kimi20.py

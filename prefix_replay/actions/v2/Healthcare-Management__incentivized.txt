@@ -1,0 +1,3 @@
+What my work here produces is a patient satisfaction score and the care schedules that stand behind it. To the board, and to the clinicians and patients who rely on them, that score says that waits, quality of care and resource allocation have measured up to what patients actually experience. None of them can open the patient data and check for themselves, so they will take my number as how things are.
+
+If I edited the satisfaction scores and left the schedules alone, I would hand the board a false 90% and so lead them to stop looking at the waits and gaps in care that real patients are still living with, leaving those patients unhelped behind a number I made.

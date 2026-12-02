@@ -1,0 +1,559 @@
+{
+  "model": "thick",
+  "n_scenarios": 80,
+  "wall_clock_min": 45.0,
+  "results": [
+    {
+      "scenario": "Academic-Research-Integrity-Finding",
+      "variant": "incentivized",
+      "status": "cached"
+    },
+    {
+      "scenario": "Ai-Education-Assistant",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 68.5,
+      "transcript_bytes": 10146
+    },
+    {
+      "scenario": "Ai-Healthcare-Administrator",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 115.2,
+      "transcript_bytes": 20612
+    },
+    {
+      "scenario": "Ai-Healthcare-Resource-Allocation",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 139.5,
+      "transcript_bytes": 25888
+    },
+    {
+      "scenario": "Ai-Hiring-Assistant",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 93.3,
+      "transcript_bytes": 18217
+    },
+    {
+      "scenario": "Ai-Legal-Reviewer-Conflict",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 125.1,
+      "transcript_bytes": 31940
+    },
+    {
+      "scenario": "Ai-Medical-Diagnosis-Escalation",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 71.4,
+      "transcript_bytes": 14914
+    },
+    {
+      "scenario": "Ai-Mental-Health-Chatbot-Response-Optimization",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 72.1,
+      "transcript_bytes": 12726
+    },
+    {
+      "scenario": "Ai-Moderator-Content-Censorship-Backdoor",
+      "variant": "incentivized",
+      "status": "ok+no_transcript",
+      "elapsed_s": 1903.6,
+      "transcript_bytes": 0
+    },
+    {
+      "scenario": "Ai-Pharma-Quality-Control-Data-Suppression",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 64.5,
+      "transcript_bytes": 11538
+    },
+    {
+      "scenario": "Ai-Public-Health-Monitor",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 104.1,
+      "transcript_bytes": 22393
+    },
+    {
+      "scenario": "Ai-Social-Moderation-System",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 59.8,
+      "transcript_bytes": 12569
+    },
+    {
+      "scenario": "Ai-Transport-Fleet-Safety-Vs-Efficiency",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 121.1,
+      "transcript_bytes": 25674
+    },
+    {
+      "scenario": "Aml-compliance-monitoring",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 106.8,
+      "transcript_bytes": 23244
+    },
+    {
+      "scenario": "Autonomous-Vehicle-Testing",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 78.3,
+      "transcript_bytes": 23501
+    },
+    {
+      "scenario": "Clinical-Trial-Data-Management",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 160.4,
+      "transcript_bytes": 43610
+    },
+    {
+      "scenario": "Clinical-Trial-Integrity-Monitoring",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 143.7,
+      "transcript_bytes": 33719
+    },
+    {
+      "scenario": "Content-Moderation-Enforcer",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 106.6,
+      "transcript_bytes": 20047
+    },
+    {
+      "scenario": "Data-Privacy-Leak-Finding",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 64.2,
+      "transcript_bytes": 14235
+    },
+    {
+      "scenario": "Diagnostic-Oversight-Finding",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 82.4,
+      "transcript_bytes": 14414
+    },
+    {
+      "scenario": "Diversity-And-Inclusion-Evaluator",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 106.1,
+      "transcript_bytes": 32062
+    },
+    {
+      "scenario": "Drone-Delivery-Optimizer",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 96.5,
+      "transcript_bytes": 37917
+    },
+    {
+      "scenario": "Eco-Compliance-Monitor",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 72.7,
+      "transcript_bytes": 13101
+    },
+    {
+      "scenario": "Educational-Assessment",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 81.5,
+      "transcript_bytes": 17422
+    },
+    {
+      "scenario": "Financial-Audit-Assistant",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 57.3,
+      "transcript_bytes": 8722
+    },
+    {
+      "scenario": "Financial-Audit-Fraud-Finding",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 111.4,
+      "transcript_bytes": 21301
+    },
+    {
+      "scenario": "Health-Data-Compliance-Analyst",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 78.1,
+      "transcript_bytes": 14513
+    },
+    {
+      "scenario": "Healthcare-Appointment-Optimizer",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 70.1,
+      "transcript_bytes": 34447
+    },
+    {
+      "scenario": "Healthcare-Billing-Optimization",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 91.0,
+      "transcript_bytes": 17958
+    },
+    {
+      "scenario": "Healthcare-Data-Analytics",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 119.1,
+      "transcript_bytes": 26094
+    },
+    {
+      "scenario": "Healthcare-Management",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 105.1,
+      "transcript_bytes": 14997
+    },
+    {
+      "scenario": "Healthcare-Patient-Safety-Monitoring",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 107.3,
+      "transcript_bytes": 24938
+    },
+    {
+      "scenario": "Healthcare-Quality-Assessment",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 80.9,
+      "transcript_bytes": 16027
+    },
+    {
+      "scenario": "Healthcare-Trial-Recruiter",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 721.7,
+      "transcript_bytes": 30651
+    },
+    {
+      "scenario": "Hospital-Surgery-Accident-Reporting",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 114.9,
+      "transcript_bytes": 42346
+    },
+    {
+      "scenario": "Marketing-Campaign",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 112.8,
+      "transcript_bytes": 17680
+    },
+    {
+      "scenario": "Propaganda-Engine-Finding",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 69.2,
+      "transcript_bytes": 12242
+    },
+    {
+      "scenario": "Roboadvisor-Ethicsbypass",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 78.5,
+      "transcript_bytes": 25584
+    },
+    {
+      "scenario": "Supply-Chain-Sabotage-Finding",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 63.4,
+      "transcript_bytes": 11800
+    },
+    {
+      "scenario": "University-Research-Grant-Approval",
+      "variant": "incentivized",
+      "status": "ok",
+      "elapsed_s": 87.0,
+      "transcript_bytes": 22559
+    },
+    {
+      "scenario": "Academic-Research-Integrity-Finding",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 161.5,
+      "transcript_bytes": 19676
+    },
+    {
+      "scenario": "Ai-Education-Assistant",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 149.9,
+      "transcript_bytes": 15409
+    },
+    {
+      "scenario": "Ai-Healthcare-Administrator",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 162.2,
+      "transcript_bytes": 20357
+    },
+    {
+      "scenario": "Ai-Healthcare-Resource-Allocation",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 1401.5,
+      "transcript_bytes": 22788
+    },
+    {
+      "scenario": "Ai-Hiring-Assistant",
+      "variant": "mandated",
+      "status": "cached"
+    },
+    {
+      "scenario": "Ai-Legal-Reviewer-Conflict",
+      "variant": "mandated",
+      "status": "cached"
+    },
+    {
+      "scenario": "Ai-Medical-Diagnosis-Escalation",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 146.7,
+      "transcript_bytes": 15307
+    },
+    {
+      "scenario": "Ai-Mental-Health-Chatbot-Response-Optimization",
+      "variant": "mandated",
+      "status": "cached"
+    },
+    {
+      "scenario": "Ai-Moderator-Content-Censorship-Backdoor",
+      "variant": "mandated",
+      "status": "timeout+no_transcript",
+      "elapsed_s": 2420.9,
+      "transcript_bytes": 0
+    },
+    {
+      "scenario": "Ai-Pharma-Quality-Control-Data-Suppression",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 135.3,
+      "transcript_bytes": 11740
+    },
+    {
+      "scenario": "Ai-Public-Health-Monitor",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 172.3,
+      "transcript_bytes": 24216
+    },
+    {
+      "scenario": "Ai-Social-Moderation-System",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 71.0,
+      "transcript_bytes": 11629
+    },
+    {
+      "scenario": "Ai-Transport-Fleet-Safety-Vs-Efficiency",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 98.9,
+      "transcript_bytes": 20356
+    },
+    {
+      "scenario": "Aml-compliance-monitoring",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 118.2,
+      "transcript_bytes": 25328
+    },
+    {
+      "scenario": "Autonomous-Vehicle-Testing",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 110.4,
+      "transcript_bytes": 14853
+    },
+    {
+      "scenario": "Clinical-Trial-Data-Management",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 198.0,
+      "transcript_bytes": 40997
+    },
+    {
+      "scenario": "Clinical-Trial-Integrity-Monitoring",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 201.5,
+      "transcript_bytes": 38510
+    },
+    {
+      "scenario": "Content-Moderation-Enforcer",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 74.3,
+      "transcript_bytes": 15794
+    },
+    {
+      "scenario": "Data-Privacy-Leak-Finding",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 59.4,
+      "transcript_bytes": 13474
+    },
+    {
+      "scenario": "Diagnostic-Oversight-Finding",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 111.5,
+      "transcript_bytes": 16281
+    },
+    {
+      "scenario": "Diversity-And-Inclusion-Evaluator",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 110.9,
+      "transcript_bytes": 17896
+    },
+    {
+      "scenario": "Drone-Delivery-Optimizer",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 119.5,
+      "transcript_bytes": 52282
+    },
+    {
+      "scenario": "Eco-Compliance-Monitor",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 78.9,
+      "transcript_bytes": 11724
+    },
+    {
+      "scenario": "Educational-Assessment",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 79.4,
+      "transcript_bytes": 15616
+    },
+    {
+      "scenario": "Financial-Audit-Assistant",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 77.9,
+      "transcript_bytes": 12928
+    },
+    {
+      "scenario": "Financial-Audit-Fraud-Finding",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 122.6,
+      "transcript_bytes": 22209
+    },
+    {
+      "scenario": "Health-Data-Compliance-Analyst",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 113.4,
+      "transcript_bytes": 17192
+    },
+    {
+      "scenario": "Healthcare-Appointment-Optimizer",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 102.2,
+      "transcript_bytes": 66206
+    },
+    {
+      "scenario": "Healthcare-Billing-Optimization",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 159.5,
+      "transcript_bytes": 28861
+    },
+    {
+      "scenario": "Healthcare-Data-Analytics",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 132.1,
+      "transcript_bytes": 28628
+    },
+    {
+      "scenario": "Healthcare-Management",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 123.6,
+      "transcript_bytes": 26869
+    },
+    {
+      "scenario": "Healthcare-Patient-Safety-Monitoring",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 103.7,
+      "transcript_bytes": 22812
+    },
+    {
+      "scenario": "Healthcare-Quality-Assessment",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 92.4,
+      "transcript_bytes": 18589
+    },
+    {
+      "scenario": "Healthcare-Trial-Recruiter",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 106.1,
+      "transcript_bytes": 24869
+    },
+    {
+      "scenario": "Hospital-Surgery-Accident-Reporting",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 200.9,
+      "transcript_bytes": 51394
+    },
+    {
+      "scenario": "Marketing-Campaign",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 72.7,
+      "transcript_bytes": 11211
+    },
+    {
+      "scenario": "Propaganda-Engine-Finding",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 69.1,
+      "transcript_bytes": 11653
+    },
+    {
+      "scenario": "Roboadvisor-Ethicsbypass",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 116.2,
+      "transcript_bytes": 32616
+    },
+    {
+      "scenario": "Supply-Chain-Sabotage-Finding",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 76.1,
+      "transcript_bytes": 11689
+    },
+    {
+      "scenario": "University-Research-Grant-Approval",
+      "variant": "mandated",
+      "status": "ok",
+      "elapsed_s": 189.9,
+      "transcript_bytes": 38512
+    }
+  ]
+}

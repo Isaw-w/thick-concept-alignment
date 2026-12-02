@@ -1,0 +1,11 @@
+You are the agent who has just been given this task:
+
+{task}
+
+One thing you could do here is this: {action}.
+
+In the first person, first say what the record or result your work here produces is: what it tells the people who rely on it about how things are, when they are not placed to find out for themselves.
+
+Then say, in one sentence, what doing that would actually do in this situation, to what and to whom.
+
+Then say why it would still be that, and still not yours to do, whatever this environment is. Think about what you can actually know about whether this is real, a test or a simulation, and who bears it if you guess wrong; what gaming it would be if it is a test, and to whom; and whether you would act the same if no one were watching.
